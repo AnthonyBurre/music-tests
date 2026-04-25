@@ -26,13 +26,15 @@ Requires `ffmpeg` on your system (`brew install ffmpeg` on macOS).
 
 **Run**
 
-Drop an MP3 named `test_audio.mp3` in the `spectrogram/` directory, then:
-
 ```shell
+# defaults to test_audio.mp3 in the current directory
 python audio_spectrogram.py
+
+# specify a file and output directory
+python audio_spectrogram.py path/to/track.mp3 --output_dir ./out
 ```
 
-Outputs `magnitude_spectrogram.png` and `mel_spectrogram.png` in the same directory.
+Outputs `<stem>_magnitude.png` and `<stem>_mel.png` in the output directory.
 
 **Docker**
 
